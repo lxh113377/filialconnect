@@ -3,15 +3,15 @@
   "license": "MIT",
   "feed": "rootlist/online_root_domains.txt",
   "branch": "main",
-  "commit": "df358b531e47eaa61f23795d2515eec018ec8c5a",
-  "fetched_utc": "2026-11-23T15:13:41Z",
-  "refresh_due_by_utc": "2026-12-03T15:13:41Z",
+  "commit": "fd576f6c918e85b568ef8d4ed8eb8da21ac7f5ea",
+  "fetched_utc": "2026-11-30T16:01:44Z",
+  "refresh_due_by_utc": "2026-12-10T16:01:44Z",
   "refresh_cadence_days": 7,
   "refresh_grace_days": 3,
-  "domains": 86144,
+  "domains": 84877,
   "malformed_skipped": 0,
   "coverage_note": "international phishing roots only; mainland-China domains counted below",
-  "mainland_cn_domains": 925,
-  "snapshot_sha256": "15a82789f04d7293b9995e0da5bbe2b4cb17e01fad5b24c91ea3d19841b8c9cc",
-  "raw_upstream_sha256": "15a82789f04d7293b9995e0da5bbe2b4cb17e01fad5b24c91ea3d19841b8c9cc"
+  "mainland_cn_domains": 928,
+  "snapshot_sha256": "7db95c998b5f964b975dd658e270a4c78a3f7240359390e64297d78fe8a0bb0b",
+  "raw_upstream_sha256": "7db95c998b5f964b975dd658e270a4c78a3f7240359390e64297d78fe8a0bb0b"
 }
